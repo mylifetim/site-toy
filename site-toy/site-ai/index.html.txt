@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>STEAM益智玩具推荐 - 儿童早教|拼装积木|科学实验|益智礼物</title>
+<meta name="keywords" content="STEAM玩具,益智玩具,儿童玩具,早教玩具,拼装积木,科学实验套装,玩具工厂,玩具批发">
+<meta name="description" content="2026最火STEAM益智玩具清单，安全无异味、适合3-12岁，家长必看早教益智玩具推荐。">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div class="container">
+<header>
+<h1>STEAM玩具库 · 儿童益智玩具</h1>
+<p>越玩越聪明 · 安全·早教·益智</p >
+</header>
+<div class="search-box">
+<input type="text" id="search" placeholder="搜索玩具..." oninput="doSearch()">
+</div>
+<main>
+<div class="cardList" id="cardList"></div>
+</main>
+<footer>
+<p>©2026 本站仅为信息整理，不代表官方</p >
+</footer>
+</div>
+<script src="js/app.js"></script>
+</body>
+</html>

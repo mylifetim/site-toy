@@ -1,0 +1,29 @@
+let allData = []
+fetch('data.json')
+  .then(res => res.json())
+  .then(data => {
+    allData = data
+    renderList(data)
+  })
+
+function renderList(data) {
+  const el = document.getElementById('cardList')
+  el.innerHTML = ''
+  data.forEach(item => {
+    el.innerHTML += `
+    <div class="card">
+      <h3>${item.title}</h3>
+      <p>${item.desc}</p >
+      <a href=" " target="_blank">查看详情</a >
+    </div>
+    `
+  })
+}
+
+function doSearch() {
+  const kw = document.getElementById('search').value.toLowerCase()
+  const filtered = allData.filter(i =>
+    i.title.toLowerCase().includes(kw) || i.desc.toLowerCase().includes(kw)
+  )
+  renderList(filtered)
+}
